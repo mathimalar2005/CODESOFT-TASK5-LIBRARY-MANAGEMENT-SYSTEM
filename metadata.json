@@ -1,0 +1,5 @@
+{
+  "name": "ArchiveVault: Terminal Hack Library",
+  "description": "A terminal-themed library management system with retro ASCII aesthetics, scanning animations, and a system boot sequence.",
+  "requestFramePermissions": []
+}
